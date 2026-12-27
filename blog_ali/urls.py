@@ -17,22 +17,23 @@ Including another URLconf
 from django.contrib import admin
 from django.urls import path
 from django.http.response import HttpResponse 
+from articles.views import articles_list
 
-def hello_world(r):
-    return HttpResponse("<h1>Hello world!</h1>")
+# def hello_world(r):
+#     return HttpResponse("<h1>Hello world!</h1>")
 
-def test(r):
-    return HttpResponse("<h2>TEST</h2>")
+# def test(r):
+#     return HttpResponse("<h2>TEST</h2>")
 
-def quadFUNK(r):
-    return HttpResponse("f(x)=ax^2+bx+c")
+# def quadFUNK(r):
+#     return HttpResponse("f(x)=ax^2+bx+c")
 
-def chicken(r):
-    return HttpResponse(" kuritsa")
+# def chicken(r):
+#     return HttpResponse(" kuritsa")
 urlpatterns = [
     path('admin/', admin.site.urls),
-    path("hello/", hello_world),
-    path("test/", test),
-    path("chicken/", chicken),
-    path("math/", quadFUNK),
+    path("path", articles_list),
+#     path("test/", test),
+#     path("chicken/", chicken),
+#     path("math/", quadFUNK),
 ]
