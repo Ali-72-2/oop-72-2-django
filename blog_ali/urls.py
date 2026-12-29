@@ -32,7 +32,7 @@ from articles.views import articles_list
 #     return HttpResponse(" kuritsa")
 urlpatterns = [
     path('admin/', admin.site.urls),
-    path("path", articles_list),
+    path("", articles_list),
 #     path("test/", test),
 #     path("chicken/", chicken),
 #     path("math/", quadFUNK),

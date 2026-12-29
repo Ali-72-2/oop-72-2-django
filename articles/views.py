@@ -12,7 +12,7 @@ def articles_list(r):
 
     for i in articles:
         text += (
-            f"<br>{i.title}: {i.text[:5]} :  {i.price}  :{i.created_at.strftime('%Y-%m-%d')} : {i.status[:2]}<br>"
+            f"<br>{i.title}: {i.text[:5]} :  {i.created_at.strftime('%Y-%m-%d')}<br>"
         )
 
     return HttpResponse(text)
